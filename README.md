@@ -17,3 +17,11 @@ Compile with GCC:
 ```bash
 gcc Project_Smart_Vehicle_Rental_and_Mobility_Hub.c -o hub
 ./hub
+```
+
+## Current Limitations
+Everything runs in memory—closing the program resets the fleet and bookings (file persistence isn't added yet).
+
+The billing module currently calculates invoices using sample vehicle/customer structs rather than pulling directly from the live fleet array.
+
+The 30-minute spot hold timer advances via manual minute input rather than system clock timestamps.
